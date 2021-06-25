@@ -18,4 +18,4 @@ Unless it is specified you only need 1 of each material per piece of alloy.
 
 To create an alloy you use the Alloy Forge with some fuel. Some materials require a higher tier of Forge, which is specified in the parantheses of the alloy. You can read up on Alloy Forge tiers in the [Alloy Forge Tutorial](https://github.com/Noaaan/MythicMetals/wiki/Alloy-Forge-Tutorial).
 
-![](https://media.discordapp.net/attachments/857970721166065674/857970737201676348/unknown.png)
+![](https://media.discordapp.net/attachments/857970721166065674/857974474442539068/unknown.png)
