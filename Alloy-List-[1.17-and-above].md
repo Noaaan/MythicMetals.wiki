@@ -1,3 +1,4 @@
+## Alloys
 There are currently 6 alloys in Mythic Metals:  
  
 Bronze (tier 1) - Copper-tin alloy. Needs 2 copper and 1 tin.    
@@ -11,7 +12,10 @@ Using the forge you can also combine Midas Gold with any other raw metal to crea
  
 Unless it is specified you only need 1 of each material per piece of alloy.  
 
-To create an alloy you use the Alloy Forge with some fuel. Some materials require a higher tier of Forge, which is specified in the parantheses of the alloy.   
-[TODO - CREATE PAGE ON AF WIKI ABOUT TIERS].
+### Tiers
+Currently as of 1.3.0 of Alloy Forgery there are 5 different tiers of forges:  
+Bricks and Stone Bricks are a **Tier 1** Alloy Forge.  
+Deepslate and Blackstone are a **Tier 2** Alloy Forge.  
+Endstone is a **Tier 3** Alloy Forge.   
 
 ![](https://media.discordapp.net/attachments/857970721166065674/857974474442539068/unknown.png)
