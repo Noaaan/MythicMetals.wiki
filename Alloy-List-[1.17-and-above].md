@@ -3,7 +3,7 @@ There are currently 6 alloys in Mythic Metals:
  
 Bronze (tier 1) - Copper-tin alloy. Needs 2 copper and 1 tin.    
 Celestium (tier 2) - Made from the same materials as Star Platinum, but with the inclusion of Kyber and Unobtainium.  
-Durasteel (tier 1) - A stronger steel made from Quadrillum and Manganese. Needs 2 quadrillum and 1 manganese.     
+Durasteel (tier 1) - A stronger steel made from Quadrillum and Manganese. Needs 1 quadrillum and 1 manganese.     
 Hallowed (tier 2) - Uses the three hallowed materials Adamantite, Mythril and Orichalcum to be forged.  
 Metallurgium (tier 2) - Uses the same materials as Hallowed, but with the addition of Palladium and Unobtainium.  
 Steel (tier 1) - A mangalloy, which is composed by iron and manganese.  
