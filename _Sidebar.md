@@ -1,1 +1,1 @@
-Test Link [Click me!](https://github.com/LordDeatHunter/Alloy-Forgery/wiki/Building-a-Forge)
+## [How to build an Alloy Forge](https://github.com/LordDeatHunter/Alloy-Forgery/wiki/Building-a-Forge)
