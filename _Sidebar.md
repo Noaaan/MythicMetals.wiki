@@ -1,1 +1,2 @@
 ## [How to build an Alloy Forge](https://github.com/LordDeatHunter/Alloy-Forgery/wiki/Building-a-Forge)
+## [Legacy Content](https://github.com/Noaaan/MythicMetals/wiki/Legacy-Content)
