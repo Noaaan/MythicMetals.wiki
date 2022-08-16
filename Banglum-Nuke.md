@@ -1,0 +1,20 @@
+*War... War never changes*  
+
+So you want to learn how to build a nuke, huh?  
+Well, its not so hard as you think. Does require a lot of specialized materials.  
+
+You are going to need a lot of Banglum and Morkite.  
+The multiblock is going to cost you 14 blocks of Banglum Blocks, and 12 blocks of Morkite, structured like this:
+
+![Picture of the structure of the Banglum Nuke, forming a 3x3x3 cube of alternating Banglum Blocks and Morkite Blocks, with a Banglum Nuke Core in the middle](https://media.discordapp.net/attachments/857970721166065674/1009162900100874260/unknown.png)
+
+
+For the core of the bomb you need a Banglum Chunk as well.  
+
+![Picture of the recipe of a Banglum Nuke Core. [BMB][MCM][BMB] B = Raw Banglum Block, M = Morkite Block, C = Banglum Chunk](https://media.discordapp.net/attachments/857970721166065674/1009161228523933706/unknown.png)
+
+To finally light it, simply use your trusty Flint and Steel...
+
+... and get out as fast as you can.
+
+
