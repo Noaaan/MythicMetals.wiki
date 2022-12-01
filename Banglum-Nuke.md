@@ -17,4 +17,9 @@ To finally light it, simply use your trusty Flint and Steel...
 
 ... and get out as fast as you can.
 
+---
+
+Some might ask: "How do you use the different Nuke Cores?"
+
+Well, it is simple: replace the Banglum Nuke Core with the new one when building it. Nothing more, nothing less. 
 
