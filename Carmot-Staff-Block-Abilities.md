@@ -13,4 +13,5 @@
 | Star Platinum | Lets you swing the staff really fast.  |
 | Beacon | Grants players in a large radius (18 blocks) a random beacon effect for 30 seconds.  |
 | Lapis | Grants more experience to the user while being held.  |
-| Stormyx | Creates a forcefield while holding that reflects | projectiles.  |
+| Stormyx | Creates a forcefield while holding that reflects projectiles.  |
+| Sponge| Removes water in a 12 block radius.  |
