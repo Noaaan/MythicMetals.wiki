@@ -15,3 +15,4 @@
 | Lapis | Grants more experience to the user while being held.  | 0.14.2+ |
 | Stormyx | Creates a forcefield while holding that reflects projectiles.  | 0.16.0+ |
 | Sponge | Removes water in a 12 block radius.  |  0.17.0+ |
+| Hallowed| Makes the staff much stronger.  | 0.17.0+ |
