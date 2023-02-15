@@ -3,6 +3,7 @@
 So you want to learn how to build a nuke, huh?  
 Well, its not so hard as you think. Does require a lot of specialized materials.  
 
+## Multiblock
 You are going to need a lot of Banglum and Morkite.  
 The multiblock is going to cost you 14 blocks of Banglum Blocks, and 12 blocks of Morkite, structured like this:
 
@@ -19,7 +20,17 @@ To finally light it, simply use your trusty Flint and Steel...
 
 ---
 
+## Unique Nuke Cores
 Some might ask: "How do you use the different Nuke Cores?"
 
 Well, it is simple: replace the Banglum Nuke Core with the new one when building it. Nothing more, nothing less. 
 
+### Carmot Nuke Core
+Using this nuke core, the explosion will magically exclude all ores when it explodes
+
+TODO - Add screenshot of the recipe, which is Banglum Nuke Core + Carmot Block in a smithing table
+
+### Quadrillum Nuke Core
+This nuke core will sacrifice some of the radius, while doubling the damage dealt from the explosion
+
+TODO - Add screenshot of the recipe, which is Banglum Nuke Core + 8 raw quadrillum surrounding it in a crafting table
