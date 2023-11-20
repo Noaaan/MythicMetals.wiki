@@ -1,5 +1,5 @@
 ## [How to build an Alloy Forge](https://github.com/wisp-forest/Alloy-Forgery/wiki/Building-a-Forge)
 ## [Legacy Content](https://github.com/Noaaan/MythicMetals/wiki/Legacy-Content)
 ## [Banglum Nuke](https://wiki.mythicmetals.com/equipment/banglum-nukes/)
-## [Carmot Staff Block Abilities](https://wiki.mythicmetals.com/faq)
-## [Mythril Drill Upgrades](https://wiki.mythicmetals.com/faq)
+## [Carmot Staff Block Abilities](https://wiki.mythicmetals.com/faq/#what-blocks-can-i-put-into-the-carmot-staff)
+## [Mythril Drill Upgrades](https://wiki.mythicmetals.com/faq/#how-do-i-upgrade-a-mythril-drill)
