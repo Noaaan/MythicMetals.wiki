@@ -1,10 +1,13 @@
-# Welcome to the Mythic Metals wiki!
+# Welcome to the old Mythic Metals wiki!
 
-This is under construction, and will most likely take a while to fully implement.  
-Here (once finished) you will be able to find details about the different materials introduced in Mythic Metals. It will include images of the ores, recipes for alloys, minor "lore" and technical details of where to find them.  
+## WE ARE MOVING!
 
-Unfortunately I have not found the time to work on this yet. My only excuse is that due to the numerous changes I actively make for the mod it is a bit too much work to also maintain a wiki at the same time.  
-Until I can make better tools to automate this process, the wiki is in my backlog of things to do.  
+Hop on over to https://wiki.mythicmetals.com for future juicy details
+
+This was under construction, and will most likely redirect to the website wiki eventually.  
+Once finished you will be able to find details about the different materials introduced in Mythic Metals. It will include images of the ores, recipes for alloys, minor "lore" and technical details of where to find them.  
+
+Unfortunately I have not found the time to work on this yet. My only excuse is that due to the numerous changes I actively make for the mod it is a bit too much work to also maintain a wiki at the same time. I have made tools to automate some of this process, but writing the wiki is in my backlog of things to do.  
 
 If you only care for technical details, especially if you are a server manager or modpack developer, I recommend asking in the [Wraith Discord Server](https://discord.com/invite/69cKvQWScC).  
 
